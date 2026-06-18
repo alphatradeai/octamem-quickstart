@@ -1,7 +1,6 @@
 """Run the full OctaMem live test suite.
 
-    cd octamem-python-tests
-    python run_all.py
+    python tests/run_all.py
 
 Reads OCTAMEM_API_KEY from .env (or the environment). Tests the SDK core and
 every framework integration against the live OctaMem API. Frameworks that

@@ -43,7 +43,7 @@ def require_key() -> str:
     key = os.environ.get("OCTAMEM_API_KEY")
     if not key:
         raise RuntimeError(
-            "OCTAMEM_API_KEY is not set. Add it to octamem-python-tests/.env "
+            "OCTAMEM_API_KEY is not set. Copy .env.example to .env and add your key, "
             "or export it before running."
         )
     return key
