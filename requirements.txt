@@ -1,0 +1,3 @@
+# Installs the OctaMem SDK + all three framework integrations from PyPI.
+# Prefer installing only what you need, e.g. `pip install "octamem[langchain]"`.
+octamem[integrations]>=1.1.1
